@@ -124,6 +124,13 @@ network protocols, game server logic, databases, build systems and the tools aro
 - 🌱 Lately: Dear ImGui desktop apps and code generation tools
 - 💬 Talk to me on [Discord](https://discord.com/invite/CBdgrh7) or open an issue
 
+I develop in my spare time. If you like what we do, you can support the me with a donation.
+
+[![Donate][DonateBadge]][DonateUrl]
+
+[DonateBadge]: https://img.shields.io/badge/Donate-PayPal-0070BA?style=for-the-badge&logo=paypal&logoColor=white
+[DonateUrl]: https://www.paypal.com/donate/?hosted_button_id=EXFNSCMK5EUXC
+
 ## Toolbox
 
 <p>
