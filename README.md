@@ -70,41 +70,6 @@
 </picture>
 
 </details>
-<details name="theme">
-<summary><b>🔵 Theme: Stutzer &amp; Co.</b></summary>
-<br>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Zyres/Zyres/output/stutzer/banner-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Zyres/Zyres/output/stutzer/banner-light.svg">
-  <img alt="Zyres, C++ developer" src="https://raw.githubusercontent.com/Zyres/Zyres/output/stutzer/banner-dark.svg" width="100%">
-</picture>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Zyres/Zyres/output/stutzer/stats-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Zyres/Zyres/output/stutzer/stats-light.svg">
-  <img alt="Commits, solved issues, pull requests and streaks" src="https://raw.githubusercontent.com/Zyres/Zyres/output/stutzer/stats-dark.svg" width="100%">
-</picture>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Zyres/Zyres/output/stutzer/activity-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Zyres/Zyres/output/stutzer/activity-light.svg">
-  <img alt="Contribution activity of the last 12 months" src="https://raw.githubusercontent.com/Zyres/Zyres/output/stutzer/activity-dark.svg" width="100%">
-</picture>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Zyres/Zyres/output/stutzer/languages-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Zyres/Zyres/output/stutzer/languages-light.svg">
-  <img alt="Languages weighted by my commits, commits per year" src="https://raw.githubusercontent.com/Zyres/Zyres/output/stutzer/languages-dark.svg" width="100%">
-</picture>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Zyres/Zyres/output/stutzer/repos-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Zyres/Zyres/output/stutzer/repos-light.svg">
-  <img alt="Repositories with the most commits" src="https://raw.githubusercontent.com/Zyres/Zyres/output/stutzer/repos-dark.svg" width="100%">
-</picture>
-
-</details>
 
 <p align="center">
   <a href="https://ascemu.org"><img alt="ascemu.org" src="https://img.shields.io/badge/ascemu.org-ff8a1f?style=flat-square&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyMTkuMiAyMTkuMiI+PHBhdGggZmlsbD0iI2ZmZiIgZmlsbC1ydWxlPSJldmVub2RkIiBkPSJNMjUuNTcsNzAuNDVMNjYuMTgsNzAuNDVMNzAuNjUsNzAuNThMNzQuODQsNzAuOTdMNzguNzMsNzEuNjFMODIuMzQsNzIuNTJMODUuNjYsNzMuNjlMODguNjksNzUuMTJMOTEuNDMsNzYuODFMOTMuODgsNzguNzVMOTYuMDQsODAuOTZMOTcuOTIsODMuNDNMOTkuNTAsODYuMTVMMTAwLjgwLDg5LjE0TDEwMS44MSw5Mi4zOEwxMDIuNTMsOTUuODlMMTAyLjk3LDk5LjY1TDEwMy4xMSwxMDMuNjhMMTAzLjExLDE0Ny4yN0wxMDEuNjMsMTQ4Ljc1TDg3LjYzLDE0OC43NUw4Ni4xMSwxNDcuMjdMODYuMTEsMTI2LjU5TDQxLjExLDEyNi41OUw0MS4xMSwxNDcuMjdMMzkuNjQsMTQ4Ljc1TDI1LjU3LDE0OC43NUwyNC4xMSwxNDcuMjdMMjQuMTEsNzEuOThaTTQxLjExLDg2Ljc1TDQxLjExLDEwOS41OUw4Ni4xMSwxMDkuNTlMODYuMDYsMTA2Ljk2TDg1Ljg5LDEwNC40OUw4NS42MiwxMDIuMThMODUuMjQsMTAwLjAzTDg0Ljc0LDk4LjA0TDg0LjE0LDk2LjIyTDgzLjQzLDk0LjU1TDgyLjYxLDkzLjA1TDgxLjY4LDkxLjcwTDgwLjY0LDkwLjUyTDc5LjQ5LDg5LjUwTDc4LjI0LDg4LjY0TDc2Ljg3LDg3Ljk0TDc1LjM5LDg3LjQwTDczLjgxLDg3LjAyTDcyLjExLDg2LjgwWk0xMTYuMTEsNzAuNDVMMTkzLjYyLDcwLjQ1TDE5NS4wOCw3MS45N0wxOTUuMDgsODUuMjJMMTkzLjYyLDg2Ljc1TDEzMy4xMSw4Ni43NUwxMzMuMTEsMTAxLjIxTDE1My4wMywxMDEuMjFMMTU0LjQ5LDEwMi42N0wxNTQuNDksMTE1Ljk3TDE1My4wMywxMTcuNDNMMTMzLjExLDExNy40M0wxMzMuMTEsMTMxLjc1TDE2MC40MSwxMzEuNzVMMTYxLjI5LDEzMS43MUwxNjIuMTksMTMxLjYxTDE2My4xMSwxMzEuNDRMMTY0LjA2LDEzMS4xOUwxNjUuMDQsMTMwLjg4TDE2Ni4wNCwxMzAuNTBMMTY3LjA3LDEzMC4wNUwxNjguMTIsMTI5LjUzTDE2OS4xOSwxMjguOTVMMTcwLjI5LDEyOC4yOUwxNzEuNDIsMTI3LjU2TDE3Mi41NiwxMjYuNzdMMTczLjc0LDEyNS45MEwxNzQuOTQsMTI0Ljk3TDE3Ni4xNiwxMjMuOTdMMTc3LjQxLDEyMi45MEwxOTMuNjIsMTIyLjkwTDE5NS4wOCwxMjQuMzZMMTk1LjA4LDEyNy4zNkwxOTMuMDQsMTI5Ljk1TDE5MS4wMCwxMzIuMzdMMTg4Ljk3LDEzNC42M0wxODYuOTUsMTM2LjcxTDE4NC45NCwxMzguNjRMMTgyLjkzLDE0MC4zOUwxODAuOTQsMTQxLjk4TDE3OC45NSwxNDMuNDBMMTc2Ljk3LDE0NC42NUwxNzUuMDAsMTQ1Ljc0TDE3My4wNCwxNDYuNjZMMTcxLjA4LDE0Ny40MUwxNjkuMTMsMTQ3Ljk5TDE2Ny4xOSwxNDguNDFMMTY1LjI2LDE0OC42NkwxNjMuMzQsMTQ4Ljc1TDExNy42MiwxNDguNzVMMTE2LjE2LDE0Ny4yOVoiLz48L3N2Zz4="></a>
